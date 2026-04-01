@@ -1,0 +1,98 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+body {
+    background: #f7f9fc;
+    color: #1f2a44;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 80px;
+    background: #fff;
+}
+
+.navbar .logo img {
+    height: 40px;
+}
+
+.menu a {
+    margin-left: 25px;
+    text-decoration: none;
+    color: #1f2a44;
+    font-weight: 500;
+}
+
+.menu a:hover {
+    color: #2563eb;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #e5e7eb;
+}
+
+.studentet-section {
+    padding: 80px;
+}
+
+.studentet-section h1 {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.studentet-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.studentet-item {
+    background-color: #fff;
+    padding: 25px 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.studentet-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.12);
+}
+
+.studentet-item img {
+    border-radius: 50%;
+    margin-bottom: 10px;
+}
+
+.footer {
+    background: #1f2937;
+    color: #e5e7eb;
+    padding: 60px 80px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+}
+
+.footer a:hover {
+    color: #2563eb;
+}
+
+.footer a {
+    color: #e5e7eb;
+    text-decoration: none;
+}
+
+.footer ul {
+    list-style: none;
+}
+
+.footer h2 {
+    margin-bottom: 15px;
+}
